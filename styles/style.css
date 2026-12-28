@@ -1,10 +1,7 @@
 /* Общие размеры страницы и повторяющиеся элементы */
-:root {
-  --text-color: #000;
-  --paper-color: #fff;
-  --overlay-color: rgb(0 0 0 / 60%);
-  color: var(--text-color);
-  background-color: var(--paper-color);
+body {
+  color: #000;
+  background-color: #fff;
 }
 
 html {
@@ -52,11 +49,12 @@ html {
   font-size: 18px;
   line-height: 22px;
   white-space: nowrap;
-}
-
-.header__links-list-item:not(.header__links-list-item_no-bullit) {
   list-style: circle;
   list-style-position: inside;
+}
+
+.header__links-list-item_no-bullit {
+  list-style: none;
 }
 
 .header__link {
@@ -91,7 +89,7 @@ html {
   position: relative;
   min-height: 757px;
   padding: 165px 50px 50px;
-  color: var(--paper-color);
+  color: #fff;
   background-image: url('../images/cover.jpg');
   background-position: center;
   background-size: cover;
@@ -101,7 +99,7 @@ html {
   position: absolute;
   z-index: 0;
   inset: 0;
-  background-color: var(--overlay-color);
+  background-color: rgba(0, 0, 0, 0.6);
 }
 
 .cover__title {
@@ -111,7 +109,7 @@ html {
   flex-direction: column;
   gap: 20px;
   width: 100%;
-  color: var(--paper-color);
+  color: #fff;
   font-size: 100px;
   font-weight: 700;
   line-height: 115px;
@@ -150,7 +148,7 @@ html {
 
 .cover__description-text {
   width: 637px;
-  color: var(--paper-color);
+  color: #fff;
   font-size: 22px;
   font-weight: 400;
   line-height: 28px;
@@ -164,19 +162,14 @@ html {
   align-items: center;
   justify-content: center;
   min-height: 51px;
-  border: 1px solid var(--paper-color);
-  color: var(--paper-color);
+  border: 1px solid #fff;
+  color: #fff;
   background: transparent;
   font-size: 22px;
   font-weight: 400;
   line-height: 1;
   text-decoration: none;
   text-transform: uppercase;
-}
-
-.bet-button:hover {
-  color: #000;
-  background-color: var(--paper-color);
 }
 
 /* Лоты */
@@ -210,7 +203,7 @@ html {
 .card-link {
   display: flex;
   width: 100%;
-  color: var(--paper-color);
+  color: #fff;
   text-decoration: none;
 }
 
@@ -222,7 +215,7 @@ html {
   justify-content: space-between;
   min-height: 596px;
   padding: 48px 40px;
-  color: var(--paper-color);
+  color: #fff;
   background-position: center;
   background-size: cover;
 }
@@ -243,7 +236,7 @@ html {
 .card__text {
   position: relative;
   z-index: 1;
-  color: var(--paper-color);
+  color: #fff;
 }
 
 .card__title {
@@ -267,7 +260,7 @@ html {
   width: 192px;
   height: 25px;
   margin: 30px 0 0 16px;
-  border-bottom: 1px solid var(--text-color);
+  border-bottom: 1px solid #000;
   font-size: 20px;
   font-weight: 400;
   line-height: 23px;
@@ -328,14 +321,6 @@ html {
   font-size: 20px;
   font-weight: 400;
   line-height: 24px;
-}
-
-.about__text p:first-child {
-  width: 688px;
-}
-
-.about__text p:last-child {
-  width: 693px;
 }
 
 /* Подвал */
@@ -400,11 +385,3 @@ html {
   height: 48px;
 }
 
-.footer__social-link:focus-visible,
-.header a:focus-visible,
-.footer a:focus-visible,
-.bet-button:focus-visible,
-.lots a:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 4px;
-}

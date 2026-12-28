@@ -15,7 +15,7 @@
   </head>
   <body>
     <header class="header">
-      <nav class="header__menu" aria-label="Главная навигация">
+      <nav class="header__menu">
         <ul class="header__links-list">
           <li class="header__links-list-item header__links-list-item_no-bullit">
             <a class="header__link header__link_active" href="#cover">главная</a>
@@ -29,7 +29,7 @@
         </ul>
       </nav>
 
-      <a class="header__logo" href="#cover" aria-label="Оно тебе надо — на главную">
+      <a class="header__logo" href="#cover">
         <img
           class="header__logo-image"
           src="images/logo-black.svg"
@@ -45,8 +45,8 @@
     </header>
 
     <main>
-      <section class="cover" id="cover" aria-labelledby="cover-title">
-        <div class="overlay" aria-hidden="true"></div>
+      <section class="cover" id="cover">
+        <div class="overlay"></div>
         <h1 class="cover__title" id="cover-title">
           <span class="aligned-text aligned-text_left">Оно</span>
           <span class="aligned-text aligned-text_center">тебе</span>
@@ -60,13 +60,13 @@
         </div>
       </section>
 
-      <section class="lots" id="lots" aria-labelledby="lots-heading">
+      <section class="lots" id="lots">
         <h2 class="lots__heading" id="lots-heading">Лоты</h2>
         <ul class="lots__card-list">
           <li class="lots__card-list-item">
             <a class="card-link" href="#about">
               <article class="card card_type_film">
-                <div class="overlay" aria-hidden="true"></div>
+                <div class="overlay"></div>
                 <h3 class="card__title">
                   Фильм режиссёра, который бросил киношколу
                 </h3>
@@ -80,7 +80,7 @@
           <li class="lots__card-list-item">
             <a class="card-link" href="#about">
               <article class="card card_type_book">
-                <div class="overlay" aria-hidden="true"></div>
+                <div class="overlay"></div>
                 <h3 class="card__title">
                   Книга, где описан один скучный день из жизни рекламного агента
                 </h3>
@@ -98,7 +98,7 @@
           <li class="lots__card-list-item">
             <a class="card-link" href="#about">
               <article class="card card_type_picture">
-                <div class="overlay" aria-hidden="true"></div>
+                <div class="overlay"></div>
                 <h3 class="card__title">
                   Картина, которую повторит даже 5-летний сын маминой подруги
                 </h3>
@@ -115,7 +115,7 @@
         <a class="lots__look-more-link" href="#about">посмотреть больше</a>
       </section>
 
-      <section class="about" id="about" aria-labelledby="about-title">
+      <section class="about" id="about">
         <div class="about__column about__column_logo">
           <div class="about__logo">
             <img
@@ -156,7 +156,7 @@
         <span>наб. Принсенграхт 263-265, Амстердам</span>
       </address>
 
-      <nav class="footer__menu" aria-label="Навигация в подвале">
+      <nav class="footer__menu">
         <ul class="footer__menu-list">
           <li class="footer__menu-list-item">
             <a class="footer__menu-link footer__menu-link_active" href="#cover">главная</a>
@@ -170,16 +170,15 @@
         </ul>
       </nav>
 
-      <ul class="footer__social-list" aria-label="Социальные сети">
+      <ul class="footer__social-list">
         <li class="footer__social-list-item">
           <a
             class="footer__social-link"
             href="https://www.youtube.com/"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="YouTube"
           >
-            <img class="footer__social-icon" src="images/yt.svg" alt="" />
+            <img class="footer__social-icon" src="images/yt.svg" alt="YouTube" />
           </a>
         </li>
         <li class="footer__social-list-item">
@@ -188,9 +187,8 @@
             href="https://vk.com/"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="ВКонтакте"
           >
-            <img class="footer__social-icon" src="images/vk.svg" alt="" />
+            <img class="footer__social-icon" src="images/vk.svg" alt="ВКонтакте" />
           </a>
         </li>
         <li class="footer__social-list-item">
@@ -199,9 +197,8 @@
             href="https://www.pinterest.com/"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Pinterest"
           >
-            <img class="footer__social-icon" src="images/pinterest.svg" alt="" />
+            <img class="footer__social-icon" src="images/pinterest.svg" alt="Pinterest" />
           </a>
         </li>
       </ul>
