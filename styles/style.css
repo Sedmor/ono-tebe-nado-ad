@@ -1,18 +1,11 @@
 /* Общие размеры страницы и повторяющиеся элементы */
-:root {
-  --page-width: 1100px;
-  --text-color: #000;
-  --paper-color: #fff;
-  --overlay-color: rgb(0 0 0 / 60%);
-}
-
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  color: var(--text-color);
-  background-color: var(--paper-color);
+  color: #000;
+  background-color: #fff;
 }
 
 .address {
@@ -95,7 +88,7 @@ body {
   position: relative;
   min-height: 757px;
   padding: 165px 50px 50px;
-  color: var(--paper-color);
+  color: #fff;
   background-image: url('../images/cover.jpg');
   background-position: center;
   background-size: cover;
@@ -105,7 +98,7 @@ body {
   position: absolute;
   z-index: 0;
   inset: 0;
-  background-color: var(--overlay-color);
+  background-color: rgb(0 0 0 / 60%);
 }
 
 .cover__title {
@@ -115,7 +108,7 @@ body {
   flex-direction: column;
   gap: 20px;
   width: 100%;
-  color: var(--paper-color);
+  color: #fff;
   font-size: 100px;
   font-weight: 700;
   line-height: 115px;
@@ -154,7 +147,7 @@ body {
 
 .cover__description-text {
   width: 637px;
-  color: var(--paper-color);
+  color: #fff;
   font-size: 22px;
   font-weight: 400;
   line-height: 28px;
@@ -168,8 +161,8 @@ body {
   align-items: center;
   justify-content: center;
   min-height: 51px;
-  border: 1px solid var(--paper-color);
-  color: var(--paper-color);
+  border: 1px solid #fff;
+  color: #fff;
   background: transparent;
   font-size: 22px;
   font-weight: 400;
@@ -180,7 +173,7 @@ body {
 
 .bet-button:hover {
   color: #000;
-  background-color: var(--paper-color);
+  background-color: #fff;
 }
 
 /* Лоты */
@@ -214,7 +207,7 @@ body {
 .card-link {
   display: block;
   height: 100%;
-  color: var(--paper-color);
+  color: #fff;
   text-decoration: none;
 }
 
@@ -228,7 +221,7 @@ body {
   height: 100%;
   padding: 40px;
   overflow: hidden;
-  color: var(--paper-color);
+  color: #fff;
   background-position: center;
   background-size: cover;
 }
@@ -249,7 +242,7 @@ body {
 .card__text {
   position: relative;
   z-index: 1;
-  color: var(--paper-color);
+  color: #fff;
 }
 
 .card__title {
@@ -273,7 +266,7 @@ body {
   width: 192px;
   height: 25px;
   margin: 30px 0 0 16px;
-  border-bottom: 1px solid var(--text-color);
+  border-bottom: 1px solid #000;
   font-size: 20px;
   font-weight: 400;
   line-height: 23px;
